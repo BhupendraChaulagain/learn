@@ -20,5 +20,7 @@ int main()
         
     }
     printf("%d", max);
+    printf("jgjfudfg")
+    ;
     return 0;
 }
